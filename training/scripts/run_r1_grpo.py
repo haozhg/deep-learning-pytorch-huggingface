@@ -196,7 +196,7 @@ def grpo_function(
     dataset = dataset.map(lambda x: generate_r1_prompt(x["nums"], x["target"]))
 
     # split the dataset into train and test
-    train_test_split = dataset.train_test_split(test_size=0.1)
+    train_test_split = dataset.train_test_split(test_size=1000)
 
     train_dataset = train_test_split["train"]
     test_dataset = train_test_split["test"]
